@@ -36,3 +36,8 @@
 | **🐧Methodology & Phases**      | Reconnaissance & Enumeration, Cryptographic Analysis, Exploitation (Offline Dictionary Attack), Impact & Remediation |
 | **🛠️Tooling & Environment**        | Kali Linux 2026.2 (`curl`) on VirtualBox 7.2 (2048 MB RAM), Hash Calculator, Dictionary Password Cracker |
 | **📚Modules Referenced**       | WK4_PM (Kali Tooling), W3-PM5 (Report writing), PDF Hash Extraction & Password Cracking |
+
+---
+
+# 1.📋 Executive Summary
+   An authorized penetration test was conducted against the Mediroza General Hospital web application ([https://medirozahospital.com](https://medirozahospital.com)). The engagement identified an end-to-end attack chain in which minor reconnaissance and authentication weaknesses led to unauthorized portal access, decryption of sensitive patient laboratory reports, discovery of a legacy backup directory, and exposure of plaintext database records containing staff compensation and shareholder details.   Overall, seven vulnerabilities were identified across the application—including three Critical, two High, and two Medium severity issues—demonstrating how chained misconfigurations can compromise both Protected Health Information (PHI) and internal organizational data.   
