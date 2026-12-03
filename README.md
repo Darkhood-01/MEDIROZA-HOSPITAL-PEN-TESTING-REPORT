@@ -182,4 +182,14 @@ This breach exposes Mediroza General Hospital to severe regulatory and legal lia
 * **🖥️ Server & Backup Hardening**
   * Disable directory listing (`Options -Indexes` or equivalent server configuration) across all web directories.
   * Remove legacy database backups such as `mediroza_db_backup_2019.sql` from web-accessible folders and store backups exclusively in secure, access-controlled locations.
+
+  ---
   
+# 👤 Author
+
+**Emmanuel success ochuko**\
+Cybersecurity intern B084D
+
+LinkedIn: [(https://www.linkedin.com/in/emmanuel-richard-5008a1406/)](https://www.linkedin.com/in/emmanuel-richard-5008a1406/)
+---
+
