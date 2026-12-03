@@ -165,9 +165,7 @@ This breach exposes Mediroza General Hospital to severe regulatory and legal lia
 
 # 🛡️ 8. Remediation  Recommendations
 
-The following remediation controls address the root causes across authentication, file security, and server configuration:
-
-To secure patient data and mitigate these vulnerabilities, the following measures should be implemented immediately:
+### To secure patient data and mitigate these vulnerabilities at their root causes—spanning authentication, file security, and server configuration, implement the following controls immediately:
 
 * **🔒 Enforce Broken Access Control / IDOR Protections:** Ensure the "My lab reports" portal strictly isolates user sessions so an authenticated patient can only view and download their own records, rather than exposing multiple patients' files on a shared interface.
 * **🔑 Eliminate Weak & Default Passwords:** Discontinue the use of static, weak, or common passwords (`123456`, `password`) for encrypting laboratory documents. If file-level encryption is used, generate unique, high-entropy cryptographically random passwords (minimum 12–16 alphanumeric and special characters) per document.
